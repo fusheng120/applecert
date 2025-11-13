@@ -1,0 +1,7 @@
+||certs.apple.com^
+||crl.apple.com^
+||ocsp.apple.com^
+||ocsp2.apple.com^
+||ocsp.digicert.com^
+||valid.apple.com^
+||appattest.apple.com^
